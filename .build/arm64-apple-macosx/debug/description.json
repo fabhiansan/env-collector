@@ -1,0 +1,358 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.EnvCollector-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/sources",
+      "importPath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/DatabaseManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/EnvScanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/FolderTreeView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "EnvCollector",
+      "moduleOutputPath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/Modules/EnvCollector.swiftmodule",
+      "objects" : [
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.swift.o",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.swift.o",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.swift.o",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.swift.o",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.swift.o",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "EnvCollector_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "env_collector"
+      ],
+      "outputFileMapPath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/Modules/EnvCollector.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/fabhiantomaoludyo/development/env-collector/Sources/App.swift",
+        "/Users/fabhiantomaoludyo/development/env-collector/Sources/ContentView.swift",
+        "/Users/fabhiantomaoludyo/development/env-collector/Sources/DatabaseManager.swift",
+        "/Users/fabhiantomaoludyo/development/env-collector/Sources/EnvScanner.swift",
+        "/Users/fabhiantomaoludyo/development/env-collector/Sources/FolderTreeView.swift",
+        "/Users/fabhiantomaoludyo/development/env-collector/Sources/Models.swift"
+      ],
+      "tempsPath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "EnvCollector" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "EnvCollector",
+      "-package-name",
+      "env_collector",
+      "-c",
+      "/Users/fabhiantomaoludyo/development/env-collector/Sources/App.swift",
+      "/Users/fabhiantomaoludyo/development/env-collector/Sources/ContentView.swift",
+      "/Users/fabhiantomaoludyo/development/env-collector/Sources/DatabaseManager.swift",
+      "/Users/fabhiantomaoludyo/development/env-collector/Sources/EnvScanner.swift",
+      "/Users/fabhiantomaoludyo/development/env-collector/Sources/FolderTreeView.swift",
+      "/Users/fabhiantomaoludyo/development/env-collector/Sources/Models.swift",
+      "-I",
+      "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "EnvCollector_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "env_collector",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "EnvCollector" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector-entitlement.plist"
+    },
+    "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/DatabaseManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/EnvScanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/FolderTreeView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/Sources/Models.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/sources"
+    },
+    "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.product/Objects.LinkFileList"
+    },
+    "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

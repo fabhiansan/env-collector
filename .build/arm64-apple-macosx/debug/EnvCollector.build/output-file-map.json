@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/master.swiftdeps"
+  },
+  "/Users/fabhiantomaoludyo/development/env-collector/Sources/App.swift": {
+    "dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.d",
+    "object": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.swift.o",
+    "swiftmodule": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App~partial.swiftmodule",
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.swiftdeps",
+    "diagnostics": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/App.dia"
+  },
+  "/Users/fabhiantomaoludyo/development/env-collector/Sources/ContentView.swift": {
+    "dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.d",
+    "object": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.swift.o",
+    "swiftmodule": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/ContentView.dia"
+  },
+  "/Users/fabhiantomaoludyo/development/env-collector/Sources/DatabaseManager.swift": {
+    "dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.d",
+    "object": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.swift.o",
+    "swiftmodule": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.swiftdeps",
+    "diagnostics": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/DatabaseManager.dia"
+  },
+  "/Users/fabhiantomaoludyo/development/env-collector/Sources/EnvScanner.swift": {
+    "dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.d",
+    "object": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.swift.o",
+    "swiftmodule": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner~partial.swiftmodule",
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.swiftdeps",
+    "diagnostics": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/EnvScanner.dia"
+  },
+  "/Users/fabhiantomaoludyo/development/env-collector/Sources/FolderTreeView.swift": {
+    "dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.d",
+    "object": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.swift.o",
+    "swiftmodule": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView~partial.swiftmodule",
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.swiftdeps",
+    "diagnostics": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/FolderTreeView.dia"
+  },
+  "/Users/fabhiantomaoludyo/development/env-collector/Sources/Models.swift": {
+    "dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.d",
+    "object": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.swift.o",
+    "swiftmodule": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.swiftdeps",
+    "diagnostics": "/Users/fabhiantomaoludyo/development/env-collector/.build/arm64-apple-macosx/debug/EnvCollector.build/Models.dia"
+  }
+}
